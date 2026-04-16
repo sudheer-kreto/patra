@@ -1,0 +1,80 @@
+{
+  "notice_id": "00000000-9999-4000-a000-000000000001",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "local",
+    "name": "Hamilton County Auditor",
+    "code": "OH-HAMILTON-AUDITOR",
+    "jurisdiction": "OH",
+    "parent_agency_code": "OH-SOS"
+  },
+  "correspondence_domain": "GENERIC",
+  "notice_type": {
+    "agency_code": "UNKNOWN",
+    "ugcs_code": "GENERIC-001",
+    "description": "Unclassified correspondence — routed for manual review",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "31-5566778",
+    "business_name": "Buckeye Manufacturing LLC",
+    "entity_type": "employer"
+  },
+  "action_required": "REVIEW",
+  "urgency": "INFORMATIONAL",
+  "priority_score": 3,
+  "dates": {
+    "issued": "2026-04-10",
+    "received": "2026-04-12T10:00:00Z"
+  },
+  "original_document": {
+    "format": "PAPER_SCAN",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/generic/2026/04/generic-00000000.pdf",
+    "document_hash": "a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+    "ocr_confidence": 0.41,
+    "page_count": 2
+  },
+  "ingestion": {
+    "tier": "MAIL_SCAN",
+    "method": "usps_mailroom_ocr",
+    "adapter_id": "generic-fallback",
+    "adapter_version": "0.1.0",
+    "ingested_at": "2026-04-12T10:00:00Z",
+    "raw_payload_hash": "b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0"
+  },
+  "parsed_fields": {
+    "detected_entities": ["Hamilton County", "Auditor", "Buckeye Manufacturing"]
+  },
+  "agency_metadata": {
+    "ocr_provider": "textract"
+  },
+  "payload": {
+    "type": "GENERIC_NOTICE",
+    "ugcs_code": "GENERIC-001",
+    "subject": "Correspondence from Hamilton County Auditor",
+    "summary": "Two-page letter from the Hamilton County Auditor referencing Buckeye Manufacturing LLC. Content could not be confidently classified; requires human triage.",
+    "structured_fields": {
+      "letterhead": "Hamilton County Auditor",
+      "reference_numbers": ["HC-AUD-2026-00123"]
+    },
+    "requires_human_review": true,
+    "reason_for_fallback": "ocr_confidence_below_threshold"
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:generic-fallback@0.1.0",
+      "timestamp": "2026-04-12T10:00:00Z"
+    },
+    {
+      "action": "flagged_for_review",
+      "actor": "patra-classifier@1.0.0",
+      "timestamp": "2026-04-12T10:00:05Z",
+      "metadata": { "reason": "low_confidence" }
+    }
+  ],
+  "delivery": {
+    "status": "PENDING"
+  }
+}

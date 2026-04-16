@@ -1,0 +1,104 @@
+{
+  "notice_id": "a891c5df-23e1-48d2-a7c0-f6b901b1a012",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "state",
+    "name": "Ohio Bureau of Workers' Compensation",
+    "code": "OH-BWC",
+    "jurisdiction": "OH",
+    "division": "Employer Services"
+  },
+  "correspondence_domain": "WORKERS_COMPENSATION",
+  "notice_type": {
+    "agency_code": "PREM-INV",
+    "ugcs_code": "WC-PREM-001",
+    "description": "Ohio BWC annual premium invoice",
+    "is_recurring": true
+  },
+  "recipient": {
+    "ein": "31-5566778",
+    "state_id": "BWC-POLICY-1234567",
+    "business_name": "Buckeye Manufacturing LLC",
+    "entity_type": "employer",
+    "managed_by": {
+      "type": "cpa",
+      "firm_id": "firm_abc123",
+      "firm_name": "Nalin CPA Group"
+    }
+  },
+  "action_required": "PAY",
+  "urgency": "TIME_SENSITIVE",
+  "priority_score": 55,
+  "dates": {
+    "issued": "2026-06-01",
+    "received": "2026-06-03T13:20:00Z",
+    "response_deadline": "2026-07-01"
+  },
+  "financial": {
+    "amount_due": 18420.5,
+    "currency": "USD",
+    "tax_period": "PY-2026"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/oh/bwc/2026/06/prem-a891c5df.pdf",
+    "document_hash": "7777777777777777777777777777777777777777777777777777777777777777",
+    "page_count": 3
+  },
+  "ingestion": {
+    "tier": "PORTAL_POLL",
+    "method": "bwc_employer_portal",
+    "adapter_id": "ohio-bwc",
+    "adapter_version": "0.2.5",
+    "ingested_at": "2026-06-03T13:20:00Z",
+    "raw_payload_hash": "8888888888888888888888888888888888888888888888888888888888888888"
+  },
+  "parsed_fields": {
+    "policy_number": "1234567",
+    "policy_period": "2026-07-01 to 2027-06-30"
+  },
+  "agency_metadata": {
+    "bwc_group_rating": "GRG-MFG-017"
+  },
+  "payload": {
+    "type": "WC_PREMIUM_INVOICE",
+    "ugcs_code": "WC-PREM-001",
+    "policy_number": "1234567",
+    "policy_period_start": "2026-07-01",
+    "policy_period_end": "2027-06-30",
+    "premium_due": 18420.5,
+    "class_codes": [
+      {
+        "code": "3632",
+        "description": "Machine Shop NOC",
+        "payroll": 2800000,
+        "rate": 0.0055,
+        "premium": 15400
+      },
+      {
+        "code": "8810",
+        "description": "Clerical Office Employees NOC",
+        "payroll": 640000,
+        "rate": 0.0008,
+        "premium": 512
+      }
+    ],
+    "experience_modifier": 0.98,
+    "due_date": "2026-07-01",
+    "grace_period_days": 30
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:ohio-bwc@0.2.5",
+      "timestamp": "2026-06-03T13:20:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_to": "firm_abc123",
+    "delivered_at": "2026-06-03T13:20:30Z",
+    "channel": "api"
+  }
+}

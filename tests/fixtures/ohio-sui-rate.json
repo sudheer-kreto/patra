@@ -1,0 +1,96 @@
+{
+  "notice_id": "b14f99c2-77a8-4c2f-95a1-e33e3f1c2f21",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "state",
+    "name": "Ohio Department of Job and Family Services",
+    "code": "OH-ODJFS",
+    "jurisdiction": "OH",
+    "division": "Office of Unemployment Insurance Operations"
+  },
+  "correspondence_domain": "UNEMPLOYMENT_INSURANCE",
+  "notice_type": {
+    "agency_code": "UCE-151",
+    "ugcs_code": "UI-RATE-001",
+    "description": "Ohio ODJFS annual SUI rate determination",
+    "is_recurring": true
+  },
+  "recipient": {
+    "ein": "31-5566778",
+    "state_id": "1234567-000",
+    "business_name": "Buckeye Manufacturing LLC",
+    "entity_type": "employer",
+    "managed_by": {
+      "type": "cpa",
+      "firm_id": "firm_abc123",
+      "firm_name": "Nalin CPA Group"
+    }
+  },
+  "action_required": "REVIEW",
+  "urgency": "ROUTINE",
+  "priority_score": 13,
+  "dates": {
+    "issued": "2025-11-15",
+    "received": "2025-11-18T16:04:00Z",
+    "response_deadline": "2025-12-15",
+    "deadline_basis": {
+      "statute": "ORC 4141.242",
+      "days_allowed": 30,
+      "day_type": "calendar",
+      "start_from": "issue_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/oh/odjfs/2025/11/uce151-b14f99c2.pdf",
+    "document_hash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "page_count": 2
+  },
+  "ingestion": {
+    "tier": "PORTAL_POLL",
+    "method": "eric_ohio_portal",
+    "adapter_id": "ohio-odjfs",
+    "adapter_version": "0.3.0",
+    "ingested_at": "2025-11-18T16:04:00Z",
+    "raw_payload_hash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+  },
+  "parsed_fields": {
+    "employer_account": "1234567-000",
+    "determination_year": 2026
+  },
+  "agency_metadata": {
+    "ohio_employer_type": "contributory"
+  },
+  "payload": {
+    "type": "SUI_RATE_NOTICE",
+    "ugcs_code": "UI-RATE-001",
+    "new_rate": 0.0270,
+    "previous_rate": 0.0190,
+    "effective_year": 2026,
+    "taxable_wage_base": 9000,
+    "reserve_balance": 48250.72,
+    "reserve_ratio": 0.0125,
+    "benefit_charges": 22180.00,
+    "taxable_payroll": 3860000,
+    "surcharges": [
+      { "name": "Mutualized Surcharge", "rate": 0.0013 }
+    ],
+    "protest_deadline": "2025-12-15",
+    "protest_procedure": "Submit Form UCO-12 to ODJFS within 30 days of issue date."
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:ohio-odjfs@0.3.0",
+      "timestamp": "2025-11-18T16:04:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_to": "firm_abc123",
+    "delivered_at": "2025-11-18T16:04:30Z",
+    "channel": "api"
+  }
+}

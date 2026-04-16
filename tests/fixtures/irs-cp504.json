@@ -1,0 +1,92 @@
+{
+  "notice_id": "3c7912fe-0a21-4f4b-b602-2d6c4d4a33a2",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "federal",
+    "name": "Internal Revenue Service",
+    "code": "IRS",
+    "jurisdiction": "US",
+    "division": "Collection"
+  },
+  "correspondence_domain": "TAXATION_FEDERAL",
+  "notice_type": {
+    "agency_code": "CP504",
+    "ugcs_code": "TAX-FED-BILL-001",
+    "description": "IRS CP504 — Intent to seize (levy) state tax refund",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "86-2233445",
+    "business_name": "Riverside Restaurant Group Inc.",
+    "entity_type": "business"
+  },
+  "action_required": "PAY",
+  "urgency": "CRITICAL",
+  "priority_score": 72,
+  "dates": {
+    "issued": "2026-03-20",
+    "received": "2026-03-25T11:00:00Z",
+    "response_deadline": "2026-04-19",
+    "deadline_basis": {
+      "statute": "26 USC 6303",
+      "days_allowed": 30,
+      "day_type": "calendar",
+      "start_from": "issue_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "financial": {
+    "tax_assessed": 28400,
+    "penalty_amount": 3100,
+    "interest_amount": 2250,
+    "amount_due": 33750,
+    "currency": "USD",
+    "tax_period": "2024"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/irs/cp504/2026/03/cp504-3c7912fe.pdf",
+    "document_hash": "1111111111111111111111111111111111111111111111111111111111111111",
+    "page_count": 4
+  },
+  "ingestion": {
+    "tier": "DIRECT_API",
+    "method": "irs_tap_feed",
+    "adapter_id": "irs",
+    "adapter_version": "0.5.0",
+    "ingested_at": "2026-03-25T11:00:00Z",
+    "raw_payload_hash": "2222222222222222222222222222222222222222222222222222222222222222"
+  },
+  "parsed_fields": {
+    "cp_series": "CP504",
+    "state_refund_levy_warning": true
+  },
+  "agency_metadata": {
+    "collection_priority": "high"
+  },
+  "payload": {
+    "type": "IRS_BALANCE_DUE",
+    "ugcs_code": "TAX-FED-BILL-001",
+    "notice_number": "CP504",
+    "tax_year": 2024,
+    "tax_form": "941",
+    "tax_assessed": 28400,
+    "penalty": 3100,
+    "interest": 2250,
+    "total_amount_due": 33750,
+    "pay_by_date": "2026-04-19",
+    "is_final_notice": false,
+    "levy_warning": true
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:irs@0.5.0",
+      "timestamp": "2026-03-25T11:00:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "PENDING"
+  }
+}

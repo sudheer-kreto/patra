@@ -1,0 +1,116 @@
+{
+  "notice_id": "7a2f8d11-6b3c-4e9a-91d5-8c4a3e77b201",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "federal",
+    "name": "Internal Revenue Service",
+    "code": "IRS",
+    "jurisdiction": "US",
+    "division": "Automated Underreporter"
+  },
+  "correspondence_domain": "TAXATION_FEDERAL",
+  "notice_type": {
+    "agency_code": "CP2000",
+    "ugcs_code": "TAX-FED-AUDIT-001",
+    "description": "IRS CP2000 — proposed changes to tax return",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ssn_hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "individual_name": "[REDACTED]",
+    "entity_type": "individual"
+  },
+  "action_required": "RESPOND",
+  "urgency": "TIME_SENSITIVE",
+  "priority_score": 48,
+  "dates": {
+    "issued": "2026-02-10",
+    "received": "2026-02-18T09:15:00Z",
+    "response_deadline": "2026-03-12",
+    "tax_period_start": "2024-01-01",
+    "tax_period_end": "2024-12-31",
+    "deadline_basis": {
+      "statute": "26 USC 6213",
+      "days_allowed": 30,
+      "day_type": "calendar",
+      "start_from": "issue_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "financial": {
+    "tax_assessed": 6800,
+    "penalty_amount": 680,
+    "interest_amount": 540,
+    "amount_due": 8020,
+    "currency": "USD",
+    "tax_period": "2024"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/irs/cp2000/2026/02/cp2000-7a2f8d11.pdf",
+    "document_hash": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "page_count": 6
+  },
+  "ingestion": {
+    "tier": "MAIL_SCAN",
+    "method": "usps_mailroom_ocr",
+    "adapter_id": "irs-mailroom",
+    "adapter_version": "0.2.1",
+    "ingested_at": "2026-02-18T09:15:00Z",
+    "raw_payload_hash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+  },
+  "parsed_fields": {
+    "notice_cycle": "CP2000-202606",
+    "ocr_confidence": 0.93
+  },
+  "agency_metadata": {
+    "aur_case_id": "AUR-2024-998812345"
+  },
+  "payload": {
+    "type": "IRS_UNDERREPORTER",
+    "ugcs_code": "TAX-FED-AUDIT-001",
+    "notice_number": "CP2000",
+    "tax_year": 2024,
+    "proposed_changes": [
+      {
+        "income_type": "1099-NEC income",
+        "payer_name": "Coastal Consulting LLC",
+        "amount_reported_by_payer": 14000,
+        "amount_on_return": 0,
+        "discrepancy": 14000
+      },
+      {
+        "income_type": "1099-INT",
+        "payer_name": "First National Bank",
+        "amount_reported_by_payer": 1250,
+        "amount_on_return": 1100,
+        "discrepancy": 150
+      }
+    ],
+    "proposed_tax_change": 6800,
+    "proposed_penalty": 680,
+    "proposed_interest": 540,
+    "total_amount_due": 8020,
+    "agree_options": [
+      "Sign and return the enclosed response form",
+      "Pay the amount due online at IRS.gov/payments"
+    ],
+    "disagree_options": [
+      "Submit a signed statement explaining why the changes are incorrect",
+      "Include supporting documents (amended 1099s, corrected W-2s, etc.)",
+      "Request an appeals conference if the issue is not resolved"
+    ],
+    "response_deadline": "2026-03-12"
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:irs-mailroom@0.2.1",
+      "timestamp": "2026-02-18T09:15:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "PENDING"
+  }
+}

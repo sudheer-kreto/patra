@@ -1,0 +1,93 @@
+{
+  "notice_id": "d1f5a802-7f31-4e7a-b8f1-20fe83c5f210",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "federal",
+    "name": "U.S. Immigration and Customs Enforcement",
+    "code": "ICE",
+    "jurisdiction": "US",
+    "division": "Homeland Security Investigations"
+  },
+  "correspondence_domain": "EMPLOYMENT_VERIFICATION",
+  "notice_type": {
+    "agency_code": "NOI",
+    "ugcs_code": "IMM-I9-001",
+    "description": "ICE Notice of Inspection (I-9 audit)",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "27-5544332",
+    "business_name": "Summit Food Services LLC",
+    "entity_type": "employer"
+  },
+  "action_required": "PROVIDE_DOCS",
+  "urgency": "CRITICAL",
+  "priority_score": 81,
+  "dates": {
+    "issued": "2026-04-14",
+    "received": "2026-04-14T15:00:00Z",
+    "response_deadline": "2026-04-17",
+    "deadline_basis": {
+      "statute": "8 USC 1324a / 8 CFR 274a.2(b)(2)(ii)",
+      "days_allowed": 3,
+      "day_type": "business",
+      "start_from": "service_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/ice/noi/2026/04/noi-d1f5a802.pdf",
+    "document_hash": "4040404040404040404040404040404040404040404040404040404040404040",
+    "page_count": 4
+  },
+  "ingestion": {
+    "tier": "MANUAL",
+    "method": "in_person_service",
+    "adapter_id": "ice-noi",
+    "adapter_version": "0.1.0",
+    "ingested_at": "2026-04-14T15:00:00Z",
+    "raw_payload_hash": "5050505050505050505050505050505050505050505050505050505050505050"
+  },
+  "parsed_fields": {
+    "service_date": "2026-04-14",
+    "service_method": "in_person"
+  },
+  "agency_metadata": {
+    "field_office": "HSI Detroit"
+  },
+  "payload": {
+    "type": "I9_AUDIT",
+    "ugcs_code": "IMM-I9-001",
+    "nif_number": "NOI-2026-DET-00451",
+    "inspection_date": "2026-04-14",
+    "documents_requested": [
+      "All Form I-9s for current employees",
+      "All Form I-9s for employees terminated within the last 3 years",
+      "Quarterly wage reports for the prior two years",
+      "List of current and former employees, hire and term dates"
+    ],
+    "response_deadline": "2026-04-17",
+    "employee_sample_size": 0,
+    "agent_name": "SA J. Rodriguez"
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "manual:firm_admin",
+      "timestamp": "2026-04-14T15:00:00Z"
+    },
+    {
+      "action": "escalated",
+      "actor": "patra-router@1.0.0",
+      "timestamp": "2026-04-14T15:00:02Z",
+      "metadata": { "reason": "ICE_NOI_3_day_deadline" }
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_at": "2026-04-14T15:00:30Z",
+    "channel": "api"
+  }
+}

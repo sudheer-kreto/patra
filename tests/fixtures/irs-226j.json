@@ -1,0 +1,111 @@
+{
+  "notice_id": "9f02abc1-4e12-4a6e-9b0c-11d9334c2b4e",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "federal",
+    "name": "Internal Revenue Service",
+    "code": "IRS",
+    "jurisdiction": "US",
+    "division": "ACA Compliance"
+  },
+  "correspondence_domain": "ACA_HEALTHCARE",
+  "notice_type": {
+    "agency_code": "226J",
+    "ugcs_code": "TAX-FED-ACA-001",
+    "description": "IRS Letter 226J — proposed Employer Shared Responsibility Payment",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "47-3344556",
+    "business_name": "Midwest Logistics Holdings Inc.",
+    "entity_type": "employer",
+    "managed_by": {
+      "type": "cpa",
+      "firm_id": "firm_abc123",
+      "firm_name": "Nalin CPA Group"
+    }
+  },
+  "action_required": "RESPOND",
+  "urgency": "CRITICAL",
+  "priority_score": 73,
+  "dates": {
+    "issued": "2026-01-10",
+    "received": "2026-01-14T08:30:00Z",
+    "response_deadline": "2026-02-09",
+    "tax_period_start": "2023-01-01",
+    "tax_period_end": "2023-12-31",
+    "deadline_basis": {
+      "statute": "26 USC 4980H",
+      "days_allowed": 30,
+      "day_type": "calendar",
+      "start_from": "issue_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "financial": {
+    "penalty_amount": 128520,
+    "amount_due": 128520,
+    "currency": "USD",
+    "tax_period": "2023"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/irs/226j/2026/01/226j-9f02abc1.pdf",
+    "document_hash": "3333333333333333333333333333333333333333333333333333333333333333",
+    "page_count": 14
+  },
+  "ingestion": {
+    "tier": "MAIL_SCAN",
+    "method": "usps_mailroom_ocr",
+    "adapter_id": "irs-mailroom",
+    "adapter_version": "0.2.1",
+    "ingested_at": "2026-01-14T08:30:00Z",
+    "raw_payload_hash": "4444444444444444444444444444444444444444444444444444444444444444"
+  },
+  "parsed_fields": {
+    "ale_group_id": "ALE-0004123",
+    "tax_year": 2023
+  },
+  "agency_metadata": {
+    "aca_case_id": "ACA-2023-0004123"
+  },
+  "payload": {
+    "type": "IRS_ACA_PENALTY",
+    "ugcs_code": "TAX-FED-ACA-001",
+    "notice_number": "226J",
+    "tax_year": 2023,
+    "proposed_esrp": 128520,
+    "section_4980h_category": "A",
+    "employee_count_ftes": 214,
+    "months_subject_to_penalty": [
+      "2023-03",
+      "2023-04",
+      "2023-05",
+      "2023-06",
+      "2023-07",
+      "2023-08"
+    ],
+    "response_deadline": "2026-02-09",
+    "form_14764_required": true
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:irs-mailroom@0.2.1",
+      "timestamp": "2026-01-14T08:30:00Z"
+    },
+    {
+      "action": "routed",
+      "actor": "patra-router@1.0.0",
+      "timestamp": "2026-01-14T08:30:05Z",
+      "metadata": { "routed_to": "cpa_required" }
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_to": "firm_abc123",
+    "delivered_at": "2026-01-14T08:31:00Z",
+    "channel": "webhook"
+  }
+}

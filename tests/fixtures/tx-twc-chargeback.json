@@ -1,0 +1,90 @@
+{
+  "notice_id": "ff334c12-9871-4a6a-abcd-6a5501ee3291",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "state",
+    "name": "Texas Workforce Commission",
+    "code": "TX-TWC",
+    "jurisdiction": "TX",
+    "division": "Tax Department"
+  },
+  "correspondence_domain": "UNEMPLOYMENT_INSURANCE",
+  "notice_type": {
+    "agency_code": "STATEMENT-CHARGES",
+    "ugcs_code": "UI-CHARGE-001",
+    "description": "TWC Statement of Benefit Charges",
+    "is_recurring": true
+  },
+  "recipient": {
+    "ein": "75-4443332",
+    "state_id": "TX-TWC-22-334455-6",
+    "business_name": "Lone Star Logistics Inc.",
+    "entity_type": "employer"
+  },
+  "action_required": "REVIEW",
+  "urgency": "ROUTINE",
+  "priority_score": 13,
+  "dates": {
+    "issued": "2026-01-20",
+    "received": "2026-01-22T14:00:00Z",
+    "response_deadline": "2026-02-19",
+    "tax_period_start": "2025-10-01",
+    "tax_period_end": "2025-12-31"
+  },
+  "financial": {
+    "amount_due": 4210.0,
+    "currency": "USD",
+    "tax_period": "2025-Q4"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/tx/twc/2026/01/chargeback-ff334c12.pdf",
+    "document_hash": "8080808080808080808080808080808080808080808080808080808080808080",
+    "page_count": 2
+  },
+  "ingestion": {
+    "tier": "PORTAL_POLL",
+    "method": "twc_employer_benefits_services",
+    "adapter_id": "texas-twc",
+    "adapter_version": "0.2.0",
+    "ingested_at": "2026-01-22T14:00:00Z",
+    "raw_payload_hash": "9090909090909090909090909090909090909090909090909090909090909090"
+  },
+  "parsed_fields": {
+    "statement_period": "Q4-2025"
+  },
+  "agency_metadata": {
+    "twc_account_type": "experience_rated"
+  },
+  "payload": {
+    "type": "SUI_CHARGEBACK",
+    "ugcs_code": "UI-CHARGE-001",
+    "claimant_ssn_hash": "b4d5c86bfc2e8b3e5cfe79ca9d7f6c4a2d3b5a1c9e8d7f6c5b4a3e2d1c0b9a8f",
+    "claim_effective_date": "2025-10-15",
+    "charge_period_start": "2025-10-01",
+    "charge_period_end": "2025-12-31",
+    "total_charges": 4210.0,
+    "weekly_charges": [
+      { "week_ending": "2025-10-18", "benefit_amount": 535, "charge_amount": 321 },
+      { "week_ending": "2025-10-25", "benefit_amount": 535, "charge_amount": 321 },
+      { "week_ending": "2025-11-01", "benefit_amount": 535, "charge_amount": 321 },
+      { "week_ending": "2025-11-08", "benefit_amount": 535, "charge_amount": 321 },
+      { "week_ending": "2025-11-15", "benefit_amount": 535, "charge_amount": 321 }
+    ],
+    "relief_available": true,
+    "protest_deadline": "2026-02-19"
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:texas-twc@0.2.0",
+      "timestamp": "2026-01-22T14:00:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_at": "2026-01-22T14:00:20Z",
+    "channel": "api"
+  }
+}

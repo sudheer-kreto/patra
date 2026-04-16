@@ -1,0 +1,82 @@
+{
+  "notice_id": "e02971ab-3a1f-4b5a-9d2e-5c1fa7d8f411",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "federal",
+    "name": "Equal Employment Opportunity Commission",
+    "code": "EEOC",
+    "jurisdiction": "US",
+    "division": "District Office - Philadelphia"
+  },
+  "correspondence_domain": "EQUAL_EMPLOYMENT",
+  "notice_type": {
+    "agency_code": "NOC",
+    "ugcs_code": "LABOR-FED-EEOC-001",
+    "description": "EEOC Notice of Charge of Discrimination",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "04-5566778",
+    "business_name": "Keystone Retail Partners Inc.",
+    "entity_type": "employer"
+  },
+  "action_required": "RESPOND",
+  "urgency": "TIME_SENSITIVE",
+  "priority_score": 38,
+  "dates": {
+    "issued": "2026-03-01",
+    "received": "2026-03-04T11:30:00Z",
+    "response_deadline": "2026-03-31",
+    "deadline_basis": {
+      "statute": "29 CFR 1601.15",
+      "days_allowed": 30,
+      "day_type": "calendar",
+      "start_from": "issue_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/eeoc/2026/03/noc-e02971ab.pdf",
+    "document_hash": "6060606060606060606060606060606060606060606060606060606060606060",
+    "page_count": 5
+  },
+  "ingestion": {
+    "tier": "EMAIL",
+    "method": "eeoc_portal_email",
+    "adapter_id": "eeoc",
+    "adapter_version": "0.1.2",
+    "ingested_at": "2026-03-04T11:30:00Z",
+    "raw_payload_hash": "7070707070707070707070707070707070707070707070707070707070707070"
+  },
+  "parsed_fields": {
+    "charge_number": "530-2026-02145"
+  },
+  "agency_metadata": {
+    "eeoc_investigator": "C. Thompson"
+  },
+  "payload": {
+    "type": "EEOC_CHARGE",
+    "ugcs_code": "LABOR-FED-EEOC-001",
+    "charge_number": "530-2026-02145",
+    "charging_party_name_redacted": "[REDACTED]",
+    "basis": ["sex", "retaliation"],
+    "issues": ["termination", "harassment"],
+    "date_of_harm": "2025-11-20",
+    "response_deadline": "2026-03-31",
+    "mediation_offered": true
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:eeoc@0.1.2",
+      "timestamp": "2026-03-04T11:30:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_at": "2026-03-04T11:30:30Z",
+    "channel": "webhook"
+  }
+}

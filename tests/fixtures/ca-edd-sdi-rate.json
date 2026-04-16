@@ -1,0 +1,74 @@
+{
+  "notice_id": "c88914fb-09c4-4f22-a6bc-3e501c7a01d1",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "state",
+    "name": "California Employment Development Department",
+    "code": "CA-EDD",
+    "jurisdiction": "CA",
+    "division": "SDI / PFL"
+  },
+  "correspondence_domain": "STATE_DISABILITY",
+  "notice_type": {
+    "agency_code": "SDI-RATE",
+    "ugcs_code": "DIS-RATE-001",
+    "description": "California SDI / PFL annual rate notice",
+    "is_recurring": true
+  },
+  "recipient": {
+    "ein": "94-8765432",
+    "state_id": "CA-EDD-987-6543-2",
+    "business_name": "Pacific Tech Services Inc.",
+    "entity_type": "employer"
+  },
+  "action_required": "REVIEW",
+  "urgency": "INFORMATIONAL",
+  "priority_score": 3,
+  "dates": {
+    "issued": "2025-12-05",
+    "received": "2025-12-08T09:00:00Z"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/ca/edd/2025/12/sdi-c88914fb.pdf",
+    "document_hash": "2020202020202020202020202020202020202020202020202020202020202020",
+    "page_count": 1
+  },
+  "ingestion": {
+    "tier": "EMAIL",
+    "method": "ca_edd_eservices_email",
+    "adapter_id": "california-edd",
+    "adapter_version": "0.1.4",
+    "ingested_at": "2025-12-08T09:00:00Z",
+    "raw_payload_hash": "3030303030303030303030303030303030303030303030303030303030303030"
+  },
+  "parsed_fields": {
+    "rate_year": 2026
+  },
+  "agency_metadata": {
+    "eservices_envelope_id": "EDD-ENV-7721"
+  },
+  "payload": {
+    "type": "STATE_DISABILITY_RATE",
+    "ugcs_code": "DIS-RATE-001",
+    "effective_year": 2026,
+    "employer_rate": 0.0,
+    "employee_rate": 0.012,
+    "taxable_wage_base": 168600,
+    "previous_employer_rate": 0.0,
+    "previous_employee_rate": 0.011
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:california-edd@0.1.4",
+      "timestamp": "2025-12-08T09:00:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_at": "2025-12-08T09:00:15Z",
+    "channel": "api"
+  }
+}

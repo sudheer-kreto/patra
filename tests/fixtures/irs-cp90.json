@@ -1,0 +1,95 @@
+{
+  "notice_id": "fa2b1c89-4c10-4dbe-82f2-9a6c71128999",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "federal",
+    "name": "Internal Revenue Service",
+    "code": "IRS",
+    "jurisdiction": "US",
+    "division": "Collection"
+  },
+  "correspondence_domain": "TAXATION_FEDERAL",
+  "notice_type": {
+    "agency_code": "CP90",
+    "ugcs_code": "TAX-FED-LEVY-001",
+    "description": "IRS CP90 — Final Notice of Intent to Levy and Notice of Your Right to a Hearing",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "23-7788990",
+    "business_name": "Great Lakes Plumbing Supply Co.",
+    "entity_type": "business"
+  },
+  "action_required": "APPEAL",
+  "urgency": "CRITICAL",
+  "priority_score": 80,
+  "dates": {
+    "issued": "2026-04-02",
+    "received": "2026-04-06T10:00:00Z",
+    "response_deadline": "2026-05-04",
+    "appeal_deadline": "2026-05-04",
+    "deadline_basis": {
+      "statute": "26 USC 6330",
+      "days_allowed": 30,
+      "day_type": "calendar",
+      "start_from": "issue_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "financial": {
+    "amount_due": 58200,
+    "penalty_amount": 5820,
+    "interest_amount": 4100,
+    "currency": "USD",
+    "tax_period": "2023"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/irs/cp90/2026/04/cp90-fa2b1c89.pdf",
+    "document_hash": "5555555555555555555555555555555555555555555555555555555555555555",
+    "page_count": 5
+  },
+  "ingestion": {
+    "tier": "MAIL_SCAN",
+    "method": "certified_mail_intake",
+    "adapter_id": "irs-mailroom",
+    "adapter_version": "0.2.1",
+    "ingested_at": "2026-04-06T10:00:00Z",
+    "raw_payload_hash": "6666666666666666666666666666666666666666666666666666666666666666"
+  },
+  "parsed_fields": {
+    "certified_mail_id": "7011-1234-5678-9012-3456",
+    "cdp_rights_asserted": true
+  },
+  "agency_metadata": {
+    "collection_priority": "critical",
+    "cdp_form_required": "Form 12153"
+  },
+  "payload": {
+    "type": "IRS_FINAL_LEVY_NOTICE",
+    "ugcs_code": "TAX-FED-LEVY-001",
+    "notice_number": "CP90",
+    "tax_year": 2023,
+    "total_unpaid_balance": 58200,
+    "cdp_hearing_deadline": "2026-05-04",
+    "right_to_hearing_text": "You may request a Collection Due Process hearing by filing Form 12153 within 30 days.",
+    "is_final_notice_of_intent": true
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:irs-mailroom@0.2.1",
+      "timestamp": "2026-04-06T10:00:00Z"
+    },
+    {
+      "action": "escalated",
+      "actor": "patra-router@1.0.0",
+      "timestamp": "2026-04-06T10:00:03Z",
+      "metadata": { "reason": "final_notice_of_intent_to_levy" }
+    }
+  ],
+  "delivery": {
+    "status": "PENDING"
+  }
+}

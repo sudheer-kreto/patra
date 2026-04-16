@@ -1,0 +1,110 @@
+{
+  "notice_id": "b7c3aa41-2d9e-40a6-8d75-01c0d4a66fe5",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "federal",
+    "name": "Federal Occupational Safety and Health Administration",
+    "code": "OSHA-FED",
+    "jurisdiction": "US",
+    "parent_agency_code": "DOL"
+  },
+  "correspondence_domain": "OCCUPATIONAL_SAFETY",
+  "notice_type": {
+    "agency_code": "OSHA-2",
+    "ugcs_code": "LABOR-FED-OSHA-001",
+    "description": "OSHA Citation and Notification of Penalty",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "35-1122334",
+    "business_name": "Ridgeview Construction LLC",
+    "entity_type": "employer"
+  },
+  "action_required": "APPEAL",
+  "urgency": "CRITICAL",
+  "priority_score": 75,
+  "dates": {
+    "issued": "2026-03-25",
+    "received": "2026-03-27T16:45:00Z",
+    "appeal_deadline": "2026-04-17",
+    "deadline_basis": {
+      "statute": "29 USC 659 / 29 CFR 1903.17",
+      "days_allowed": 15,
+      "day_type": "business",
+      "start_from": "received_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "financial": {
+    "penalty_amount": 24450,
+    "amount_due": 24450,
+    "currency": "USD"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/osha/2026/03/osha2-b7c3aa41.pdf",
+    "document_hash": "9999999999999999999999999999999999999999999999999999999999999999",
+    "page_count": 9
+  },
+  "ingestion": {
+    "tier": "MAIL_SCAN",
+    "method": "certified_mail_intake",
+    "adapter_id": "osha-fed",
+    "adapter_version": "0.1.0",
+    "ingested_at": "2026-03-27T16:45:00Z",
+    "raw_payload_hash": "1010101010101010101010101010101010101010101010101010101010101010"
+  },
+  "parsed_fields": {
+    "inspection_number": "1547821.015",
+    "establishment_name": "Ridgeview Construction - Jobsite 14"
+  },
+  "agency_metadata": {
+    "region": "Region 5 - Chicago"
+  },
+  "payload": {
+    "type": "OSHA_CITATION",
+    "ugcs_code": "LABOR-FED-OSHA-001",
+    "inspection_number": "1547821.015",
+    "inspection_date": "2026-02-18",
+    "establishment_address": "2201 Industrial Pkwy, Cleveland OH 44105",
+    "violations": [
+      {
+        "item_number": "1",
+        "standard_cited": "29 CFR 1926.501(b)(1)",
+        "classification": "serious",
+        "description": "Fall protection not provided for employees working on unprotected sides or edges 6 feet or more above a lower level.",
+        "proposed_penalty": 14750,
+        "abatement_date": "2026-04-10"
+      },
+      {
+        "item_number": "2",
+        "standard_cited": "29 CFR 1926.95(a)",
+        "classification": "other-than-serious",
+        "description": "PPE not provided or not used where hazards required PPE.",
+        "proposed_penalty": 2100,
+        "abatement_date": "2026-04-10"
+      },
+      {
+        "item_number": "3",
+        "standard_cited": "29 CFR 1904.39",
+        "classification": "serious",
+        "description": "Failure to report within 24 hours an inpatient hospitalization.",
+        "proposed_penalty": 7600
+      }
+    ],
+    "total_proposed_penalty": 24450,
+    "informal_conference_deadline": "2026-04-10",
+    "contest_deadline": "2026-04-17"
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:osha-fed@0.1.0",
+      "timestamp": "2026-03-27T16:45:00Z"
+    }
+  ],
+  "delivery": {
+    "status": "PENDING"
+  }
+}

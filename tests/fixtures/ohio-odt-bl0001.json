@@ -1,0 +1,111 @@
+{
+  "notice_id": "5d6f2a44-9b51-4bd3-a2d8-1f0c8e4e6a11",
+  "schema_version": "1.0.0",
+  "patra_version": "1.0.0",
+  "issuing_agency": {
+    "level": "state",
+    "name": "Ohio Department of Taxation",
+    "code": "OH-ODT",
+    "jurisdiction": "OH",
+    "division": "Employer Withholding"
+  },
+  "correspondence_domain": "TAXATION_STATE",
+  "notice_type": {
+    "agency_code": "BL0001",
+    "ugcs_code": "TAX-STATE-BILL-001",
+    "description": "Ohio ODT billing notice — balance due",
+    "is_recurring": false
+  },
+  "recipient": {
+    "ein": "31-1234567",
+    "business_name": "Buckeye Manufacturing LLC",
+    "entity_type": "employer",
+    "state_id": "OH-WH-8812345",
+    "managed_by": {
+      "type": "cpa",
+      "firm_id": "firm_abc123",
+      "firm_name": "Nalin CPA Group",
+      "firm_ein": "31-9876543"
+    }
+  },
+  "action_required": "PAY",
+  "urgency": "TIME_SENSITIVE",
+  "priority_score": 50,
+  "dates": {
+    "issued": "2026-03-15",
+    "received": "2026-03-18T14:22:00Z",
+    "response_deadline": "2026-05-14",
+    "tax_period_start": "2025-10-01",
+    "tax_period_end": "2025-12-31",
+    "deadline_basis": {
+      "statute": "ORC 5703.70",
+      "days_allowed": 60,
+      "day_type": "calendar",
+      "start_from": "issue_date",
+      "computed_by": "patra_calculator"
+    }
+  },
+  "financial": {
+    "tax_assessed": 42000,
+    "penalty_amount": 2100,
+    "interest_amount": 900,
+    "amount_due": 45000,
+    "currency": "USD",
+    "tax_period": "2025-Q4"
+  },
+  "original_document": {
+    "format": "PDF",
+    "storage_url": "https://patra-notices.s3.amazonaws.com/oh/odt/2026/03/bl0001-5d6f2a44.pdf",
+    "document_hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "page_count": 3
+  },
+  "ingestion": {
+    "tier": "PORTAL_POLL",
+    "method": "ohtax_eservices_authenticated",
+    "adapter_id": "ohio-odt",
+    "adapter_version": "0.4.2",
+    "ingested_at": "2026-03-18T14:22:00Z",
+    "raw_payload_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "parsed_fields": {
+    "notice_number": "BL0001-2026-0317-008812345",
+    "account_type": "employer_withholding",
+    "period_label": "4th Quarter 2025"
+  },
+  "agency_metadata": {
+    "ohtax_reference_id": "REF-9912837-A",
+    "originating_office": "Columbus Central"
+  },
+  "payload": {
+    "type": "STATE_TAX_BILLING",
+    "ugcs_code": "TAX-STATE-BILL-001",
+    "state_notice_id": "BL0001-2026-0317-008812345",
+    "tax_type": "employer_withholding",
+    "tax_period": "2025-Q4",
+    "tax_assessed": 42000,
+    "penalty": 2100,
+    "interest": 900,
+    "total_amount_due": 45000,
+    "pay_by_date": "2026-05-14",
+    "appeal_deadline": "2026-05-14"
+  },
+  "audit_trail": [
+    {
+      "action": "ingested",
+      "actor": "adapter:ohio-odt@0.4.2",
+      "timestamp": "2026-03-18T14:22:00Z"
+    },
+    {
+      "action": "classified",
+      "actor": "patra-classifier@1.0.0",
+      "timestamp": "2026-03-18T14:22:03Z",
+      "metadata": { "confidence": 0.97 }
+    }
+  ],
+  "delivery": {
+    "status": "DELIVERED",
+    "delivered_to": "firm_abc123",
+    "delivered_at": "2026-03-18T14:22:10Z",
+    "channel": "webhook"
+  }
+}
